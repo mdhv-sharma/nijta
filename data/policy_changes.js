@@ -2,8 +2,44 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "changes": [
+  {
+   "id": "google-gemini-hub-2026-11-29",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-11-29",
+   "title": "Google changed its Gemini Apps Privacy Hub: ai training, your controls and rights",
+   "topics": [
+    "training",
+    "rights"
+   ],
+   "details": {
+    "training": {
+     "added": [
+      "Google uses the content of your chats to train generative AI models."
+     ],
+     "removed": [
+      "Google uses the content of your future chats to train generative AI models."
+     ]
+    },
+    "rights": {
+     "added": [],
+     "removed": [
+      "Deleting history does not delete your texts with Gemini from your messaging app or carrier."
+     ]
+    }
+   },
+   "counts": {
+    "added": 6,
+    "removed": 7
+   },
+   "source": {
+    "name": "Gemini Apps Privacy Hub",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+   }
+  },
   {
    "id": "google-gemini-hub-2026-11-25",
    "kind": "auto",
