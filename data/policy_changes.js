@@ -2,8 +2,52 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "changes": [
+  {
+   "id": "google-privacy-2026-11-30",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-11-30",
+   "title": "Google changed its Google Privacy Policy: sharing with others, ads and personalisation, sensitive data",
+   "topics": [
+    "sharing",
+    "ads",
+    "sensitive"
+   ],
+   "details": {
+    "sharing": {
+     "added": [
+      "Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services , such as …"
+     ],
+     "removed": []
+    },
+    "ads": {
+     "added": [
+      "Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services , such as …"
+     ],
+     "removed": [
+      "When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in you…",
+      "In some cases, depending on your personalization settings like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to esti…"
+     ]
+    },
+    "sensitive": {
+     "added": [
+      "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people."
+     ],
+     "removed": []
+    }
+   },
+   "counts": {
+    "added": 11,
+    "removed": 12
+   },
+   "source": {
+    "name": "Google Privacy Policy",
+    "url": "https://policies.google.com/privacy?hl=en"
+   }
+  },
   {
    "id": "google-gemini-hub-2026-11-29",
    "kind": "auto",
