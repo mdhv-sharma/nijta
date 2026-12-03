@@ -1,7 +1,7 @@
 {
  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
- "checked": "2026-11-30",
- "hash": "4fb7969ccf9464852a7530a6dfbba7dfd2d274d4e7dcde0b41de7ccac6367822",
+ "checked": "2026-12-03",
+ "hash": "5ce6dd1693f3d7421ad38aa5b27c2dba7bd18a17bd99bb9e5d6ee018aa35415c",
  "sentences": [
   "Gemini Apps Privacy Hub - Gemini Apps Help Skip to main content .",
   "Gemini Apps Privacy Notice What data is collected Information you provide Gemini Apps .",
@@ -18,7 +18,7 @@
   "How can I control whether Google uses my chat content, including text & attachments, to train generative AI models?",
   "How can I control whether Google uses my audio and Gemini Live videos & screenshares to improve its services?",
   "How do I manage what Gemini remembers about me and customize my responses?",
-  "How can I control whether Gemini Apps use my past chats to personalize my experience?",
+  "How can I control whether Gemini Apps use my past chats and tasks to personalize my experience?",
   "How does Google handle my data when I use Gemini Apps while signed out?",
   "Location & other permissions information What location information do Gemini Apps collect, why, and how is it used?",
   "How do I know if Gemini Apps have access to and are using my precise location?",
@@ -286,7 +286,7 @@
   "This helps Gemini remember your workflows, project context, preferences, people in your world, and personal details across conversations.",
   "This lets you work on multi-step tasks without repeating details.",
   "Gemini may use sensitive info you provided in your tasks to personalize your experience.",
-  "You can view, edit and delete available Task Memories.",
+  "You can view, edit and delete available Task Memories .",
   "If you delete a task memory, the action that created that memory may still be stored in your Gemini history.",
   "Learn how to manage & delete your history in Gemini Apps .",
   "When you use Gemini Apps while signed out, Google processes your data (like your IP address and browser type) per the Google Privacy Policy .",

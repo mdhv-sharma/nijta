@@ -2,8 +2,37 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "changes": [
+  {
+   "id": "google-gemini-hub-2026-12-03",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-12-03",
+   "title": "Google changed its Gemini Apps Privacy Hub: memory about you",
+   "topics": [
+    "memory"
+   ],
+   "details": {
+    "memory": {
+     "added": [
+      "How can I control whether Gemini Apps use my past chats and tasks to personalize my experience?"
+     ],
+     "removed": [
+      "How can I control whether Gemini Apps use my past chats to personalize my experience?"
+     ]
+    }
+   },
+   "counts": {
+    "added": 1,
+    "removed": 1
+   },
+   "source": {
+    "name": "Gemini Apps Privacy Hub",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+   }
+  },
   {
    "id": "google-privacy-2026-11-30",
    "kind": "auto",
