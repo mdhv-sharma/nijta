@@ -2,8 +2,56 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "changes": [
+  {
+   "id": "google-privacy-2026-12-10",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-12-10",
+   "title": "Google changed its Google Privacy Policy: sharing with others, ads and personalisation, children and teens",
+   "topics": [
+    "sharing",
+    "ads",
+    "children"
+   ],
+   "details": {
+    "sharing": {
+     "added": [
+      "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+      "Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising."
+     ],
+     "removed": [
+      "We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account.",
+      "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google …"
+     ]
+    },
+    "ads": {
+     "added": [
+      "Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising.",
+      "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google …"
+     ],
+     "removed": [
+      "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google …"
+     ]
+    },
+    "children": {
+     "added": [
+      "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material."
+     ],
+     "removed": []
+    }
+   },
+   "counts": {
+    "added": 10,
+    "removed": 6
+   },
+   "source": {
+    "name": "Google Privacy Policy",
+    "url": "https://policies.google.com/privacy?hl=en"
+   }
+  },
   {
    "id": "google-gemini-hub-2026-12-03",
    "kind": "auto",
