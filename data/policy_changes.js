@@ -2,8 +2,57 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "changes": [
+  {
+   "id": "anthropic-privacy-2026-12-11",
+   "kind": "auto",
+   "company": "Anthropic",
+   "app": "Claude",
+   "date": "2026-12-11",
+   "title": "Anthropic changed its Privacy Policy: sharing with others, ai training, your controls and rights",
+   "topics": [
+    "sharing",
+    "training",
+    "rights"
+   ],
+   "details": {
+    "sharing": {
+     "added": [
+      "When you provide Inputs—including by uploading files, granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information—you are…",
+      "Claude may retrieve content and data from Third-Party Services you connect or interact with."
+     ],
+     "removed": [
+      "When you provide Inputs—including by uploading files, granting Claude access to third-party services, or instructing Claude to retrieve or act on information—you are responsible…",
+      "Claude may retrieve content and data from Third-Party Services you interact with."
+     ]
+    },
+    "training": {
+     "added": [
+      "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect …"
+     ],
+     "removed": [
+      "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful con…"
+     ]
+    },
+    "rights": {
+     "added": [
+      "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect …"
+     ],
+     "removed": [
+      "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful con…"
+     ]
+    }
+   },
+   "counts": {
+    "added": 9,
+    "removed": 3
+   },
+   "source": {
+    "name": "Privacy Policy",
+    "url": "https://www.anthropic.com/legal/privacy"
+   }
+  },
   {
    "id": "google-privacy-2026-12-10",
    "kind": "auto",
