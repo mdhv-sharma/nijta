@@ -2,8 +2,56 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "changes": [
+  {
+   "id": "google-gemini-hub-2026-12-14",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-12-14",
+   "title": "Google changed its Gemini Apps Privacy Hub: memory about you, ai training, ads and personalisation, your controls and rights",
+   "topics": [
+    "memory",
+    "training",
+    "ads",
+    "rights"
+   ],
+   "details": {
+    "memory": {
+     "added": [
+      "Background proactive check-ins: When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini rem…"
+     ],
+     "removed": []
+    },
+    "training": {
+     "added": [
+      "History and AI training: Proactive updates you receive in Gemini are saved in Gemini History and used per the Gemini Apps Privacy Notice ."
+     ],
+     "removed": []
+    },
+    "ads": {
+     "added": [
+      "Turning proactive help off stops future proactive updates and clears Gemini’s background check-in schedules, but does not turn off marketing or other Google communications, does…"
+     ],
+     "removed": []
+    },
+    "rights": {
+     "added": [
+      "Turning proactive help off stops future proactive updates and clears Gemini’s background check-in schedules, but does not turn off marketing or other Google communications, does…"
+     ],
+     "removed": []
+    }
+   },
+   "counts": {
+    "added": 9,
+    "removed": 0
+   },
+   "source": {
+    "name": "Gemini Apps Privacy Hub",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+   }
+  },
   {
    "id": "anthropic-privacy-2026-12-11",
    "kind": "auto",
