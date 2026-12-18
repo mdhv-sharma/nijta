@@ -2,8 +2,66 @@
 // "curated" entries were written by the team from public sources. "auto" entries are added by
 // tools/policy_watch.js (run daily by GitHub Actions) when a policy page changes.
 window.NIJTA_POLICY = {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "changes": [
+  {
+   "id": "google-gemini-hub-2026-12-18",
+   "kind": "auto",
+   "company": "Google",
+   "app": "Gemini",
+   "date": "2026-12-18",
+   "title": "Google changed its Gemini Apps Privacy Hub: sharing with others, ai training, human review, your controls and rights, memory about you",
+   "topics": [
+    "sharing",
+    "training",
+    "humans",
+    "rights",
+    "memory"
+   ],
+   "details": {
+    "sharing": {
+     "added": [
+      "Private AI Compute & what is shared with Gemini: Private AI Compute stores your synced messages in encrypted cloud storage within protected, hardware-isolated environments, usin…",
+      "The data shared with Gemini is subject to the Google Privacy Policy and the Gemini Apps Privacy Notice ."
+     ],
+     "removed": []
+    },
+    "training": {
+     "added": [
+      "Model training & human review: Unused messages in Private AI Compute are not used to train generative AI models or seen by human reviewers.",
+      "Connecting Google Messages in Android beta doesn’t let Google train generative AI models directly on your entire message history."
+     ],
+     "removed": []
+    },
+    "humans": {
+     "added": [
+      "Model training & human review: Unused messages in Private AI Compute are not used to train generative AI models or seen by human reviewers."
+     ],
+     "removed": []
+    },
+    "rights": {
+     "added": [
+      "If you want to remove message details or summaries already shared in past Gemini chats, you can review and delete your history any time in Gemini History .",
+      "Conversely, deleting your Gemini history doesn’t delete your messages in Google Messages."
+     ],
+     "removed": []
+    },
+    "memory": {
+     "added": [
+      "You can also manage or delete information in your memory summary ."
+     ],
+     "removed": []
+    }
+   },
+   "counts": {
+    "added": 28,
+    "removed": 0
+   },
+   "source": {
+    "name": "Gemini Apps Privacy Hub",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+   }
+  },
   {
    "id": "google-gemini-hub-2026-12-14",
    "kind": "auto",
