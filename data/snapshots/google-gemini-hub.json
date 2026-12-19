@@ -1,7 +1,7 @@
 {
  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
- "checked": "2026-12-18",
- "hash": "f13d0ff86e2b60b88a8fd00fa3572959d1698e016a8e1eaf88f08fc76a4c6d91",
+ "checked": "2026-12-19",
+ "hash": "bc6a2ac40338ede71669feefaae5d0a0844cf7766a2ea47a1c7fc47439eecb5a",
  "sentences": [
   "Gemini Apps Privacy Hub - Gemini Apps Help Skip to main content .",
   "Gemini Apps Privacy Notice What data is collected Information you provide Gemini Apps .",
@@ -56,7 +56,7 @@
   "What you say to Gemini Apps (like the prompts you submit or speak, and tasks you ask Gemini to do).",
   "What you share with Gemini Apps (like files, videos, screens you ask about , photos, imported chats, and page content you share from your browser).",
   "Transcripts and recordings of your interactions with Gemini Live.",
-  "Instructions you provide, for example, in Gems and Skills as well as Instructions for Gemini (“Saved Info”in some locales) .",
+  "Instructions you provide, for example, in Gems and Skills as well as Instructions for Gemini (“Saved Info” in some locales) .",
   "Information we collect as you use Gemini Apps.",
   "Content that Gemini Apps generates (like text, code, audio, images, video, music, public links , citations, chat summaries, and personalized insights).",
   "Information about steps our technologies take to do tasks for you or respond to your prompts, like model thinking steps, trajectory info, and tool calls.",
@@ -404,7 +404,7 @@
   "You can also control whether your chat content is used to train generative AI models .",
   "You can disconnect Google Messages in Android beta at any time in Connected Apps settings.",
   "Learn how to manage Connected Apps in Gemini and learn more about connecting or disconnecting Google Messages .",
-  "When you disconnect Google Messages in Android beta in Gemini, Gemini immediately stops syncing and accessing your message history.",
+  "When you disconnect Google Messages in Android beta in Gemini, syncing to Private AI Compute and sharing with Gemini stop.",
   "Disconnecting Google Messages in Android beta—or deleting or editing a message in the Google Messages app—doesn’t delete message information already shared in past Gemini chats.",
   "If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later.",
   "Conversely, deleting your Gemini history doesn’t delete your messages in Google Messages.",
